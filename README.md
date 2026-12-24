@@ -119,3 +119,10 @@ trading blind. Nothing here is financial advice.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Operating notes
+
+The bot is long only and stock only, with a per position stop and a daily
+drawdown cap. It scales in over three tranches in the first session,
+rebalances twice per session, and stays idle outside market hours,
+including early close days, so no order is sent into a closed session.

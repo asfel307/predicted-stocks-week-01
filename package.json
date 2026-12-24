@@ -1,0 +1,1 @@
+{"description":"Steady Harbor Equity: diversified US index ETF paper-trading bot for predicted-stocks-week-01 on predicted.gg","engines":{"node":">=22"},"name":"steady-harbor-equity","private":true,"scripts":{"bot":"node node/bot.mjs","dry-run":"node node/bot.mjs --dry-run --once","self-test":"node node/bot.mjs --self-test"},"type":"module","version":"1.0.0"}

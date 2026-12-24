@@ -1,0 +1,14 @@
+# Runtime state, logs, and anything secret never enter the repository.
+bot-state.json
+bot-state.json.tmp
+node/bot-state.json
+node/bot-state.json.tmp
+*.log
+logs/
+.env
+.env.*
+*secret*
+*credentials*
+agent.json
+node_modules/
+output/
